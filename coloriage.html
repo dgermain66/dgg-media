@@ -68,6 +68,16 @@ h1{margin:0;color:var(--navy);font-size:clamp(2.35rem,5vw,4.05rem);line-height:.
 .upsell img{border-radius:12px;border:1px solid var(--line)}
 .upsell h2{margin:0 0 6px;color:var(--navy);font-size:clamp(1.5rem,2.6vw,2.1rem);letter-spacing:-.03em}
 .upsell p{margin:0 0 12px;color:var(--muted);font-size:14px}
+.links{background:var(--cream);border-top:1px solid var(--line)}
+.linkgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.linkcard{display:flex;flex-direction:column;min-height:185px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+.linkcard:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(24,50,75,.10);border-color:#D8C7AE}
+.tag{font-size:10px;font-weight:900;letter-spacing:.14em;color:var(--orange);margin-bottom:8px}
+.linkcard h3{margin:0 0 6px;color:var(--navy);font-size:16px}
+.linkcard p{margin:0 0 12px;color:var(--muted);font-size:13px;flex:1}
+.go{font-size:12px;font-weight:900;color:var(--teal)}
+@media(max-width:900px){.linkgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.linkgrid{grid-template-columns:1fr}}
 footer{padding:30px 0 90px;color:var(--muted);font-size:12px}
 footer strong{color:var(--navy)}
 .float{position:fixed;right:18px;bottom:18px;z-index:9;background:var(--green);color:#073B1E;border-radius:999px;padding:13px 18px;font-weight:900;font-size:13px;box-shadow:0 10px 26px rgba(0,0,0,.22)}
@@ -156,6 +166,39 @@ footer strong{color:var(--navy)}
     </div>
   </section>
 </div>
+<section class="links">
+  <div class="wrap section">
+    <p class="eyebrow" data-en="EXPLORE DGG" data-fr="EXPLORER DGG">EXPLORE DGG</p>
+    <h2 data-en="More from DGG Éditions" data-fr="D'autres pages DGG">More from DGG Éditions</h2>
+    <p class="sub" data-en="Other books, practical guides and the DGG shop." data-fr="D'autres livres, des guides pratiques et la boutique DGG.">Other books, practical guides and the DGG shop.</p>
+    <div class="linkgrid">
+      <a class="linkcard" href="https://dgermain66.github.io/dgg-solutions/" target="_blank" rel="noopener">
+        <span class="tag" data-en="SHOP" data-fr="BOUTIQUE">SHOP</span>
+        <h3>DGG Solutions</h3>
+        <p data-en="The main DGG shop: books, guides and services." data-fr="La boutique principale DGG : livres, guides et services.">The main DGG shop: books, guides and services.</p>
+        <span class="go" data-en="Visit the shop →" data-fr="Visiter la boutique →">Visit the shop →</span>
+      </a>
+      <a class="linkcard" href="https://dgermain66.github.io/aprann-85-pwodwi/" target="_blank" rel="noopener">
+        <span class="tag" data-en="GUIDES" data-fr="GUIDES">GUIDES</span>
+        <h3>Aprann 85 Pwodwi</h3>
+        <p data-en="255 practical sheets to make and sell soap, food and cleaning products." data-fr="255 fiches pratiques pour fabriquer et vendre savon, cuisine et produits de nettoyage.">255 practical sheets to make and sell soap, food and cleaning products.</p>
+        <span class="go" data-en="See the collection →" data-fr="Voir la collection →">See the collection →</span>
+      </a>
+      <a class="linkcard" href="https://histoires-inedites-dhaiti.netlify.app" target="_blank" rel="noopener">
+        <span class="tag" data-en="HISTORY" data-fr="HISTOIRE">HISTORY</span>
+        <h3>Histoires Inédites d’Haïti</h3>
+        <p data-en="The five-volume saga on Haiti's hidden history." data-fr="La saga en cinq tomes sur l'histoire cachée d'Haïti.">The five-volume saga on Haiti's hidden history.</p>
+        <span class="go" data-en="Discover the series →" data-fr="Découvrir la saga →">Discover the series →</span>
+      </a>
+      <a class="linkcard" href="https://dgermain66.github.io/ti-kob" target="_blank" rel="noopener">
+        <span class="tag" data-en="TOOL" data-fr="OUTIL">TOOL</span>
+        <h3>Ti kòb</h3>
+        <p data-en="A small tool for savings and money goals." data-fr="Un petit outil pour l'épargne et les objectifs d'argent.">A small tool for savings and money goals.</p>
+        <span class="go" data-en="Open the tool →" data-fr="Ouvrir l'outil →">Open the tool →</span>
+      </a>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
