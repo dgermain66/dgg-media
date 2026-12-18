@@ -78,6 +78,8 @@ h1{margin:0;color:var(--navy);font-size:clamp(2.35rem,5vw,4.05rem);line-height:.
 .go{font-size:12px;font-weight:900;color:var(--teal)}
 @media(max-width:900px){.linkgrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.linkgrid{grid-template-columns:1fr}}
+.visit-counter{display:inline-block;margin-top:8px;font-size:12px;color:var(--muted)}
+.visit-counter strong{color:var(--navy);font-weight:900}
 footer{padding:30px 0 90px;color:var(--muted);font-size:12px}
 footer strong{color:var(--navy)}
 .float{position:fixed;right:18px;bottom:18px;z-index:9;background:var(--green);color:#073B1E;border-radius:999px;padding:13px 18px;font-weight:900;font-size:13px;box-shadow:0 10px 26px rgba(0,0,0,.22)}
@@ -204,7 +206,8 @@ footer strong{color:var(--navy)}
 <footer>
   <div class="wrap">
     <strong>DGG ÉDITIONS</strong> · Dmitri Georges Germain · Port-au-Prince, Haïti<br>
-    WhatsApp +509 3551-9867 · MonCash 3994-7674 · NatCash 3551-9867
+    WhatsApp +509 3551-9867 · MonCash 3994-7674 · NatCash 3551-9867<br>
+    <span class="visit-counter"><span data-en="Visits" data-fr="Visites">Visits</span> : <strong id="visit-count">…</strong></span>
   </div>
 </footer>
 </div>
@@ -233,6 +236,17 @@ document.querySelectorAll('[data-lang-btn]').forEach(btn => {
 let saved = 'en';
 try { saved = localStorage.getItem('dgg-lang') || 'en'; } catch(e) {}
 setLang(saved);
+</script>
+
+<script>
+(function(){
+  var el=document.getElementById('visit-count');
+  if(!el) return;
+  fetch('https://abacus.jasoncameron.dev/hit/dgg-editions-dgermain66/coloriage-96p',{cache:'no-store'})
+    .then(function(r){return r.json();})
+    .then(function(d){ if(d && typeof d.value==='number'){ el.textContent=d.value; } })
+    .catch(function(){});
+})();
 </script>
 </body>
 </html>
